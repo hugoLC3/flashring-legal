@@ -158,7 +158,7 @@ footer nav a{font-size:14px; font-weight:700}
   <div class="meta">
     <span><strong>Responsable du traitement</strong> — Tristan Leveugle, personne physique. Voir aussi les <a href="mentions-legales.html">mentions légales</a>.</span>
     <span><strong>Contact</strong> — hugodrone.2025@gmail.com</span>
-    <span><strong>Dernière mise à jour</strong> — 17 novembre 2026</span>
+    <span><strong>Dernière mise à jour</strong> — 29 novembre 2026</span>
   </div>
 
   <nav class="toc" aria-label="Sommaire">
@@ -170,7 +170,7 @@ footer nav a{font-size:14px; font-weight:700}
       <li><a href="#base-legale">Pourquoi on peut traiter ces données</a></li>
       <li><a href="#flammes">Les flammes (photos)</a></li>
       <li><a href="#contacts">Trouver des amis par numéro</a></li>
-      <li><a href="#publicite">Publicité et achats intégrés</a></li>
+      <li><a href="#publicite">Publicité, mesure d'audience et achats intégrés</a></li>
       <li><a href="#partage">Qui a accès aux données</a></li>
       <li><a href="#conservation">Combien de temps c'est gardé</a></li>
       <li><a href="#securite">Sécurité</a></li>
@@ -178,6 +178,9 @@ footer nav a{font-size:14px; font-weight:700}
       <li><a href="#transferts">Transferts hors UE</a></li>
       <li><a href="#etablissement">Connexion à ton établissement</a></li>
       <li><a href="#traceurs">Traceurs et cookies</a></li>
+      <li><a href="#transports">Bus, tram et métro</a></li>
+      <li><a href="#cantine">Carte de cantine</a></li>
+      <li><a href="#boutique">Boutique, pièces et Flashring Plus</a></li>
       <li><a href="#changements">Changements de cette page</a></li>
     </ol>
   </nav>
@@ -204,19 +207,32 @@ footer nav a{font-size:14px; font-weight:700}
         <tr><td>Lien de ton emploi du temps (.ics)</td><td>Sur ton téléphone, dans la partie sécurisée du système (Keychain sur iPhone, Keystore sur Android). L'app télécharge ce lien depuis le site de ton établissement (par exemple Pronote), sans passer par nos serveurs, et n'accepte que des liens https vers un vrai calendrier</td><td>Calculer l'heure du prochain cours pour régler le réveil</td></tr>
         <tr><td>Bus ou métro (Île-de-France), si tu l'ajoutes : l'arrêt, les lignes, la direction et tes préférences (prévenir ou avancer le réveil)</td><td>Sur ton téléphone, rangés par compte comme tes autres réglages. Au moment de lire les passages, l'identifiant de l'arrêt (rien d'autre) est envoyé à notre serveur (Cloud Functions de Google, zone Europe), qui interroge Île-de-France Mobilités</td><td>Prévenir ou avancer ton réveil quand ton véhicule est supprimé ou en retard — détails section 15</td></tr>
         <tr><td>Pseudo et mot de passe</td><td>Serveurs Firebase (Google)</td><td>Créer et sécuriser ton compte, seulement si tu utilises la partie Amis</td></tr>
+        <tr><td>E-mail de récupération (facultatif)</td><td>Firebase, lecture réservée à toi ; le code est envoyé depuis la boîte Gmail de l'éditeur</td><td>Retrouver ton compte si tu oublies ton mot de passe</td></tr>
+        <tr><td>Connexion avec Apple ou Google (facultative) : l'adresse e-mail et le nom qu'Apple ou Google transmettent</td><td>Firebase</td><td>Créer et ouvrir ton compte sans mot de passe</td></tr>
+        <tr><td>Jeton de notification et date de ta dernière utilisation</td><td>Firebase</td><td>T'envoyer « Flamme reçue » et les demandes d'ami reçues ou acceptées, et savoir si le compte sert encore</td></tr>
+        <tr><td>Objets de la boutique que tu as équipés (fond, anneau, flamme, police...) et couleurs choisies pour l'app</td><td>Ton téléphone, et Firebase quand tu as un compte (lisible par toi seul)</td><td>Les retrouver sur tous tes appareils</td></tr>
+        <tr><td>Réaction à une flamme et alerte de capture d'écran (iPhone)</td><td>Firebase, jusqu'à ce que ton ami la voie</td><td>Prévenir l'ami concerné</td></tr>
+        <tr><td>Si tu envoies « Signaler le problème » : version de l'app, système et modèle du téléphone, endroit du problème, détails techniques, ta note, le contact que tu choisis de laisser, et le nom de ton établissement seulement si tu coches la case</td><td>Firebase et boîte Gmail de l'éditeur</td><td>Réparer le problème. Tout est affiché avant l'envoi</td></tr>
         <tr><td>Parrainage (facultatif) : le pseudo de l'ami qui t'a invité, les jours où tu as ouvert l'app (un repère par jour, sur les 30 derniers jours) et les jours sans pub gagnés</td><td>Firebase. Les jours d'ouverture ne sont lisibles que par nos serveurs, pas depuis l'app</td><td>Vérifier qu'un ami invité utilise vraiment Flashring avant d'offrir à vous deux des jours sans pub</td></tr>
         <tr><td>Nom affiché, photo de profil (facultative), pseudo de l'ami qui t'a invité (facultatif)</td><td>Firebase</td><td>Personnaliser ton profil et gérer l'invitation d'amis</td></tr>
         <tr><td>Date d'acceptation de cette politique et du consentement Amis</td><td>Firebase</td><td>Garder la preuve de ton accord</td></tr>
         <tr><td>Année de naissance</td><td>Firebase, lecture réservée à toi</td><td>Savoir si un accord parental est nécessaire (art. 8 RGPD)</td></tr>
-        <tr><td>Email d'un parent + code à 6 chiffres</td><td>Firebase, temporaire</td><td>Recueillir l'accord parental pour un compte mineur</td></tr>
+        <tr><td>Email d'un parent + code à 6 chiffres</td><td>Firebase, temporaire</td><td>Recueillir l'accord parental avant 15 ans</td></tr>
         <tr><td>Liste d'amis, demandes d'amis, liste des personnes bloquées, séries de flammes</td><td>Firebase</td><td>Faire fonctionner la partie sociale</td></tr>
         <tr><td>Photo envoyée en flamme</td><td>Firebase, jusqu'à l'ouverture</td><td>Affichage au destinataire, une seule fois</td></tr>
-        <tr><td>Signalements : qui signale, qui est signalé, date, motif facultatif. Jamais la photo</td><td>Firebase, lisible uniquement par l'éditeur</td><td>Traiter les abus et protéger les utilisateurs</td></tr>
+        <tr><td>Signalements : qui signale, qui est signalé, date, motif facultatif. Jamais la photo</td><td>Firebase, lisible uniquement par l'éditeur, qui est prévenu par e-mail</td><td>Traiter les abus et protéger les utilisateurs</td></tr>
         <tr><td>Empreinte (hash) de ton numéro de téléphone, si tu actives "Trouvable par numéro"</td><td>Firebase, sous forme transformée par une clé secrète du serveur (inutilisable sans elle)</td><td>Te faire retrouver par tes amis — détails section 06</td></tr>
         <tr><td>Données techniques d'affichage pub (type d'appareil, pays approximatif, identifiants publicitaires selon ton choix)</td><td>Google AdMob</td><td>Afficher une publicité non personnalisée pour financer l'app — détails section 07</td></tr>
         <tr><td>Compteurs d'usage anonymes (écrans consultés, ex. "onglet Amis ouvert", "flamme envoyée") — jamais associés à ton pseudo ni à ton compte</td><td>Firebase Analytics (Google)</td><td>Savoir quels écrans de l'app sont vraiment utilisés, pour l'améliorer — détails section 07</td></tr>
         <tr><td>Adresse IP, au moment où l'app récupère sa police d'écriture (Baloo 2)</td><td>Serveurs Google Fonts</td><td>Afficher le texte de l'app avec sa police</td></tr>
-        <tr><td>Confirmation d'achat (si tu achètes la suppression des pubs, pas encore disponible)</td><td>Apple / Google, facturation uniquement</td><td>Retirer les publicités</td></tr>
+        <tr><td>Confirmation d'achat (suppression des pubs ou abonnement Flashring Plus)</td><td>Apple / Google pour le paiement. Le numéro de la transaction et la date de fin de l'abonnement sont gardés sur Firebase, rattachés à ton compte, et sur ton téléphone si tu n'as pas de compte</td><td>Ouvrir ce que tu as acheté et empêcher qu'un même achat serve à plusieurs comptes</td></tr>
+        <tr><td>Devoirs, notes, bulletins, absences et messages PRONOTE (« Mon travail » et accueil)</td><td>Sur ton téléphone seulement. Un résumé (devoirs, moyenne générale et sa courbe) est gardé dans le coffre sécurisé du téléphone, ainsi que des empreintes illisibles des notes déjà vues ; les messages, le détail des notes, les bulletins et les absences restent en mémoire. Rien n'est envoyé à nos serveurs</td><td>Te les montrer sur l'accueil et dans « Mon travail » — détails section 13</td></tr>
+        <tr><td>Devoirs que tu ajoutes toi-même</td><td>Sur ton téléphone seulement</td><td>Te les rappeler avec les autres</td></tr>
+        <tr><td>Carte de cantine : numéro de son code-barres</td><td>Sur ton téléphone seulement</td><td>Afficher le code à la borne — détails section 16</td></tr>
+        <tr><td>Tes matins : heure de réveil prévue, heure d'arrêt, série et records</td><td>Sur ton téléphone seulement (190 derniers jours pour le détail des matins)</td><td>Te montrer ta série, ton mois et tes records</td></tr>
+        <tr><td>Boutique : solde de pièces, objets obtenus, jour des dernières pièces prises, pubs regardées dans la journée</td><td>Sur ton téléphone ; sur Firebase, rattachés à ton compte, quand la boutique est gérée par nos serveurs</td><td>Faire fonctionner la boutique sans triche — détails section 17</td></tr>
+        <tr><td>Si tu pars de Flashring Plus : la raison choisie et un mot libre, tous deux facultatifs</td><td>Firebase, rattachés à ton compte, lisibles uniquement par l'éditeur</td><td>Comprendre ce qu'il faut améliorer</td></tr>
+        <tr><td>Image de l'appareil photo quand tu scannes un code (QR code PRONOTE, carte de cantine, code-barres d'une mission)</td><td>Lue sur ton téléphone, jamais enregistrée ni envoyée</td><td>Lire le code</td></tr>
       </tbody>
     </table>
     <p>L'app ne demande jamais ta géolocalisation. Elle compte de façon anonyme quels écrans sont consultés (section 07), peut afficher des publicités (jamais personnalisées, même section) et, si tu l'actives toi-même, accéder à ton numéro et tes contacts pour te suggérer des amis (jamais stockés en clair, section 06). Elle n'utilise pas de cookie pour te suivre : voir la section 14 sur les traceurs.</p>
@@ -225,7 +241,7 @@ footer nav a{font-size:14px; font-weight:700}
   <section id="mineurs">
     <h2><span class="n">03</span> Utilisateurs mineurs</h2>
     <p>Flashring s'adresse aux 13 ans et plus. La majorité des utilisateurs sont mineurs. L'année de naissance est demandée quand tu crées un compte, avant sa création. Elle est déclarée par toi, l'app ne peut pas la vérifier.</p>
-    <p>La partie Amis (photos, ajout de contacts) reste bloquée pour un compte mineur (moins de 18 ans) tant qu'un parent n'a pas donné son accord : un email est envoyé au parent avec un code, que celui-ci doit redonner à son enfant pour débloquer la fonctionnalité. En France, pour les moins de 15 ans, cet accord d'un parent est exigé par la loi quand le traitement repose sur le consentement.</p>
+    <p>La partie Amis (photos, ajout de contacts) reste bloquée en dessous de 15 ans tant qu'un parent n'a pas donné son accord : un email est envoyé au parent avec un code, que celui-ci doit redonner à son enfant pour débloquer la fonctionnalité. C'est ce que la loi française exige avant 15 ans quand le traitement repose sur le consentement. Comme seule l'année de naissance est demandée, l'accord est encore demandé pendant l'année des 15 ans.</p>
     <div class="card">
       <p style="margin:0"><strong>Limite assumée :</strong> comme l'app n'a pas de serveur applicatif dédié (juste Firebase), ce verrouillage ne résiste pas à un ado qui modifierait directement les requêtes techniques de l'app — il protège contre un usage normal, pas contre un contournement délibéré et technique. On le documente honnêtement plutôt que de prétendre à une garantie qu'on n'a pas.</p>
     </div>
@@ -265,7 +281,8 @@ footer nav a{font-size:14px; font-weight:700}
 
   <section id="publicite">
     <h2><span class="n">07</span> Publicité, mesure d'audience et achats intégrés</h2>
-    <p>Pour financer les frais du projet (hébergement Firebase, compte développeur), l'app peut afficher des publicités fournies par <strong>Google AdMob</strong>, et propose un achat intégré optionnel (suppression des pubs) pour les retirer, pas encore disponible dans la première version.</p>
+    <p>Pour financer les frais du projet (hébergement Firebase, compte développeur), l'app peut afficher des publicités fournies par <strong>Google AdMob</strong>, et propose des achats intégrés facultatifs, dans les versions qui les affichent : la suppression des pubs, et l'abonnement <strong>Flashring Plus</strong>, qui les retire aussi. Quand un essai gratuit est proposé, l'abonnement est ensuite prélevé automatiquement par le magasin d'applications tant que tu ne le résilies pas, et l'app l'écrit avant que tu appuies. Demande l'accord d'un parent avant tout achat.</p>
+    <p>Dans la boutique, tu peux aussi choisir de regarder une pub pour gagner des pièces. Ce n'est jamais obligatoire. Quand les pièces sont gérées par nos serveurs, l'identifiant de ton compte Flashring (une suite de caractères, pas ton nom) est transmis à Google AdMob avec cette pub, pour que Google confirme qu'elle a été vue.</p>
     <div class="card">
       <p style="margin:0"><strong>Pas de publicité ciblée.</strong> Comme la majorité des utilisateurs sont mineurs (cf. section 03), l'app indique explicitement à Google que son audience est adolescente (paramètre <em>ageRestrictedTreatment</em> du SDK AdMob) — les publicités affichées ne sont donc jamais personnalisées à partir d'un profil, d'une localisation précise ou d'un historique de navigation. Seules des données techniques minimales (type d'appareil, pays approximatif) sont transmises à Google au moment de l'affichage.</p>
     </div>
@@ -276,9 +293,9 @@ footer nav a{font-size:14px; font-weight:700}
 
   <section id="partage">
     <h2><span class="n">08</span> Qui a accès aux données</h2>
-    <p>Personne d'autre que toi et les amis que tu ajoutes toi-même ne voit ton pseudo, ta liste d'amis ou tes photos dans l'app. Techniquement, les données transitent par et sont stockées chez <strong>Google (Firebase)</strong>, qui agit comme sous-traitant (art. 28 RGPD) : Google n'utilise pas ces données à ses propres fins, les conditions Firebase incluent les clauses RGPD nécessaires.</p>
+    <p>Les autres comptes Flashring peuvent voir ton pseudo, ton nom affiché et ta photo de profil, par exemple quand ils te cherchent. Ta liste d'amis n'est visible que par toi et tes amis, pour les « amis en commun ». Une flamme n'est visible que par son destinataire. Techniquement, les données transitent par et sont stockées chez <strong>Google (Firebase)</strong>, qui agit comme sous-traitant (art. 28 RGPD) : Google n'utilise pas ces données à ses propres fins, les conditions Firebase incluent les clauses RGPD nécessaires.</p>
     <p>L'éditeur dispose d'un accès administrateur à la base Firebase. Il n'y accède que pour traiter un signalement, une demande d'un utilisateur ou un incident technique.</p>
-    <p>Flashring ne vend ni ne loue aucune donnée. Quand tu te connectes à ton établissement, la plateforme de ton établissement (PRONOTE d'Index Éducation, ou ton ENT) reçoit tes demandes de connexion, comme si tu utilisais son site : c'est elle qui reçoit ton mot de passe, jamais nos serveurs. Les seuls autres tiers qui en reçoivent sont Firebase (hébergement, sous-traitant), Google AdMob (publicité non personnalisée, section 07), Firebase Analytics (compteurs d'usage anonymes, même section) et Google Fonts (police d'écriture), jamais à but de revente commerciale. Le service d'adresses de l'État reçoit la ville ou le code postal que tu tapes pour chercher ton établissement. Cette page web est hébergée par GitHub.</p>
+    <p>Flashring ne vend ni ne loue aucune donnée. Quand tu te connectes à ton établissement, la plateforme de ton établissement (PRONOTE d'Index Éducation, ou ton ENT) reçoit tes demandes de connexion, comme si tu utilisais son site : c'est elle qui reçoit ton mot de passe, jamais nos serveurs. Les seuls autres tiers qui en reçoivent sont Firebase (hébergement, sous-traitant), Google AdMob (publicité non personnalisée, section 07), Firebase Analytics (compteurs d'usage anonymes, même section) et Google Fonts (police d'écriture), jamais à but de revente commerciale. Le service d'adresses de l'État reçoit la ville ou le code postal que tu tapes pour chercher ton établissement. Les e-mails (codes, signalements, problèmes) passent par Gmail, un service de Google. Cette page web est hébergée par GitHub.</p>
   </section>
 
   <section id="conservation">
@@ -286,11 +303,17 @@ footer nav a{font-size:14px; font-weight:700}
     <table>
       <thead><tr><th scope="col">Donnée</th><th scope="col">Durée</th></tr></thead>
       <tbody>
-        <tr><td>Compte, pseudo, liste d'amis</td><td>Tant que le compte existe. « Supprimer mon compte » efface le profil, le pseudo, les amis, l'empreinte du numéro et le verrou parental</td></tr>
+        <tr><td>Compte, pseudo, liste d'amis</td><td>Tant que le compte existe. « Supprimer mon compte » efface le profil, le pseudo, tes amis et ta trace chez eux, les demandes d'amis, les flammes en attente, les réactions et alertes, les jours d'ouverture, l'empreinte du numéro, le verrou parental et la boutique. L'identifiant technique d'un parrainage déjà compté reste, pour qu'il ne soit pas rejoué</td></tr>
         <tr><td>Flamme envoyée</td><td>Jusqu'à ouverture par le destinataire, et 24h maximum si elle n'est jamais ouverte (suppression automatique, cohérente avec la règle de série ci-dessous)</td></tr>
         <tr><td>Connexion à ton établissement (jeton, nom affiché, copie de l'emploi du temps)</td><td>Sur ton téléphone seulement. Effacés quand tu te déconnectes de ton établissement (Réglages), quand tu supprimes ton compte Flashring, ou au premier lancement après une réinstallation de l'app</td></tr>
         <tr><td>Code de vérification parentale</td><td>Le temps de la vérification, puis supprimé</td></tr>
-        <tr><td>Signalements</td><td>12 mois, conservés même après la suppression du compte, pour la sécurité des autres utilisateurs</td></tr>
+        <tr><td>Devoirs, notes, bulletins, absences, messages et menus de la cantine</td><td>Messages, détail des notes, bulletins et absences : oubliés à la fermeture de l'app. Empreintes des notes vues : effacées à la déconnexion ou à la suppression du compte. Résumé des devoirs et de la moyenne : effacé à la déconnexion de ton établissement ou à la suppression du compte. Devoirs ajoutés par toi : effacés quand tu les supprimes, deux semaines après leur date, ou à la désinstallation</td></tr>
+        <tr><td>Carte de cantine</td><td>Jusqu'à ce que tu la retires, que tu supprimes ton compte ou que tu désinstalles l'app</td></tr>
+        <tr><td>Journée partagée avec « Mes potes »</td><td>Jusqu'à la fin du lendemain (3 jours au plus), ou jusqu'à ce que tu arrêtes le partage ou supprimes ton compte</td></tr>
+        <tr><td>Matins, série et records</td><td>Sur ton téléphone, jusqu'à la désinstallation de l'app (le détail des matins : 190 jours)</td></tr>
+        <tr><td>Pièces, objets, abonnement, cadeaux, raison de départ (sur nos serveurs)</td><td>Tant que le compte existe ; effacés avec lui. Le numéro d'une transaction d'achat est gardé pour qu'elle ne serve pas deux fois</td></tr>
+        <tr><td>Signalements</td><td>12 mois, conservés même après la suppression du compte, pour la sécurité des autres utilisateurs, puis effacés automatiquement</td></tr>
+        <tr><td>« Signaler le problème » et rapports de bugs</td><td>12 mois sur nos serveurs, puis effacés automatiquement. La copie reçue par e-mail est supprimée dans le même délai</td></tr>
         <tr><td>Sauvegardes techniques de Google</td><td>Aucune sauvegarde automatique programmée n'est activée sur ce projet (la protection contre la suppression et la restauration à un instant T sont désactivées). Seul un historique technique de courte durée (1 heure) existe, pour la cohérence des lectures</td></tr>
       </tbody>
     </table>
@@ -328,7 +351,7 @@ footer nav a{font-size:14px; font-weight:700}
     <ul>
       <li><strong>Ton mot de passe n'est jamais envoyé à nos serveurs.</strong> Avec la connexion PRONOTE par la page de ton établissement ou de ton ENT, tu le tapes sur la vraie page, affichée dans l'app : Flashring ne le voit pas. Avec « Mon identifiant PRONOTE », tu le tapes dans une fenêtre de l'app, qui l'envoie directement à PRONOTE et ne le garde pas. <strong>Avec ÉcoleDirecte, il est conservé sur ton téléphone</strong> : ÉcoleDirecte ne donne pas de jeton qui le remplace, donc Flashring garde ton identifiant et ton mot de passe dans le coffre sécurisé du système (Keychain sur iPhone, Keystore sur Android), sans sauvegarde ni copie vers un autre appareil, et ne les envoie qu'à ÉcoleDirecte pour te reconnecter.</li>
       <li><strong>Ce qui reste.</strong> Pour ÉcoleDirecte : ton identifiant, ton mot de passe et la clé d'appareil qui évite de répondre à la question de sécurité à chaque fois (voir ci-dessus). Pour PRONOTE : PRONOTE donne à ton téléphone un jeton de connexion, qui remplace le mot de passe pour les connexions suivantes. Il est gardé chiffré par le système (Keychain sur iPhone, Keystore sur Android), n'est jamais sauvegardé ni copié sur un autre appareil, et ne quitte jamais ton téléphone vers nos serveurs.</li>
-      <li><strong>Ce que Flashring lit.</strong> Seulement ton emploi du temps, pour calculer l'heure de ton réveil. Pas tes notes, tes absences ni tes messages.</li>
+      <li><strong>Ce que Flashring lit.</strong> Ton emploi du temps, pour calculer l'heure de ton réveil et te l'afficher. Si ta version propose « Mon travail » (PRONOTE seulement), l'app lit aussi tes devoirs, tes notes et tes messages pour te les montrer. L'accueil les relit au plus toutes les six heures. Les messages et le détail des notes restent en mémoire le temps de l'utilisation. Un résumé (devoirs, moyenne générale et sa courbe) est gardé dans le coffre sécurisé de ton téléphone. Elle lit aussi les contrôles annoncés dans ton emploi du temps et les informations de l'établissement, pour te prévenir la veille. Elle n'écrit dans PRONOTE que ce que tu demandes : un devoir coché ou décoché, un message ou une information marqué lu ou non lu, une discussion mise à la corbeille. Quand tu les ouvres, elle lit aussi tes absences, retards et punitions, et ton bulletin s'il est publié. Si l'alerte « nouvelle note » est allumée (elle l'est par défaut, un interrupteur dans les notes l'éteint), la mise à jour de fond relit tes notes entre 7 h et 21 h, au plus toutes les deux heures, sur ton téléphone. Flashring ne répond pas aux messages. Le bouton « Ouvrir la messagerie monlycée » ouvre le site dans ton navigateur : Flashring n'y lit rien.</li>
       <li><strong>Où ça va.</strong> Les demandes partent de ton téléphone vers PRONOTE (ou ton ENT) ou vers ÉcoleDirecte. Aucune donnée scolaire n'est envoyée à un serveur de Flashring.</li>
       <li><strong>Les arrêter.</strong> « Me déconnecter » (Réglages) efface le jeton et les données associées de ton téléphone. Supprimer ton compte Flashring les efface aussi. Tu peux aussi révoquer l'accès de l'appareil depuis ton compte PRONOTE, ou changer ton mot de passe (PRONOTE ou ÉcoleDirecte).</li>
     </ul>
@@ -353,8 +376,41 @@ footer nav a{font-size:14px; font-weight:700}
     <p>Les horaires viennent d'Île-de-France Mobilités (portail PRIM), publiés sous licence ouverte ODbL, et, pour les autres villes, des réseaux de transport et de leurs collectivités (Licence Ouverte 2.0 ou ODbL selon le réseau), publiés sur le Point d'accès national aux données de transport (transport.data.gouv.fr). Les noms de communes, de départements et de régions viennent de geo.api.gouv.fr. Flashring n'est pas affilié à Île-de-France Mobilités ni aux transporteurs.</p>
   </section>
 
+  <section id="cantine">
+    <h2><span class="n">16</span> Carte de cantine</h2>
+    <p>Tu peux scanner le code-barres de ta carte de cantine, ou taper son numéro, pour l'afficher sur ton téléphone. Dans les versions qui le proposent, tu peux aussi relier ton compte TurboSelf pour voir ton solde et tes jours réservés : ton identifiant et ton mot de passe restent dans le coffre de ton téléphone et ne sont envoyés qu'à TurboSelf, jamais à nos serveurs. Dans les versions qui le proposent, tu peux aussi réserver ou annuler un repas : la demande part de ton téléphone vers TurboSelf, seulement après ta confirmation, et c'est ta cantine qui débite ton solde ; Flashring n'encaisse rien. Le numéro reste sur ton téléphone, n'est jamais envoyé à nos serveurs et disparaît quand tu retires la carte ou supprimes ton compte. L'image de l'appareil photo n'est pas enregistrée.</p>
+    <p><strong>Restos U (étudiants).</strong> Pour afficher un menu, l'app envoie à notre serveur la région et le numéro du restaurant choisi, sans nom ni compte. Notre serveur lit les menus publiés par le CNOUS (data.gouv.fr). Ton choix reste sur ton téléphone.</p>
+  </section>
+
+  <section id="boutique">
+    <h2><span class="n">17</span> Boutique, pièces et Flashring Plus</h2>
+    <p>Les pièces se gagnent dans l'app (pièces du jour, course de Flamy, série de réveil, missions, pubs que tu choisis de regarder). Elles ne s'achètent pas avec de l'argent et ne servent qu'à changer l'apparence. Les chances de chaque objet d'un pack sont affichées avant l'ouverture.</p>
+    <p>Un rappel facultatif, le soir, signale les pièces du jour qui attendent. Il est programmé par ton téléphone et se coupe dans la boutique.</p>
+    <p>Certaines apparences de Flamy se téléchargent quand tu les achètes ou quand tu les mets sur un nouveau téléphone, depuis un hébergement de Google (Firebase Hosting). Google voit alors l'adresse IP de ton téléphone ; rien sur ton compte n'est envoyé avec ce téléchargement.</p>
+    <p>Quand tu as un compte et que la boutique est gérée par nos serveurs, ton solde et tes objets sont gardés sur Firebase pour que personne ne puisse les modifier depuis un téléphone. Pour Flashring Plus, nous gardons la date de fin de l'abonnement et le numéro de la transaction donné par Apple ou Google ; nous ne voyons jamais tes moyens de paiement. L'éditeur peut aussi offrir Flashring Plus à un compte. Si tu choisis de partir, tu peux dire pourquoi : c'est facultatif et rien ne retarde la résiliation.</p>
+  </section>
+
+  <section id="meteo-sommeil-liste">
+    <h2><span class="n">18</span> Météo, sommeil et « Ma liste »</h2>
+    <ul>
+      <li><strong>Météo (facultative).</strong> Tu écris la ville de ton établissement. Ce texte est envoyé au service d'adresses de l'État (api-adresse.data.gouv.fr) pour trouver la ville. L'app envoie ensuite à notre serveur les coordonnées de la ville, arrondies à environ un kilomètre, sans nom, sans compte et sans identifiant d'appareil. Notre serveur demande la prévision à l'institut météorologique norvégien (MET Norway), qui ne reçoit rien sur toi. Flashring n'utilise pas ta position. Données : MET Norway, licence CC BY 4.0.</li>
+      <li><strong>Sommeil et « Ma liste ».</strong> Tes heures de coucher déclarées avec « Je vais dormir » et les lignes de ta liste restent sur ton téléphone, rangées par compte. Elles ne sont envoyées nulle part.</li>
+    </ul>
+  </section>
+
+  <section id="mes-potes">
+    <h2><span class="n">19</span> Mes potes (voir la journée de ses amis)</h2>
+    <p>Facultatif et éteint tant que tu ne l'actives pas. Si tu l'actives, ton emploi du temps d'<strong>aujourd'hui et de demain</strong> est envoyé sur nos serveurs (Firebase) : les heures de tes cours et, si tu choisis « Heures et salles », les matières et les salles. Ta position n'est jamais lue. Seuls tes amis, des deux côtés, non bloqués, et qui partagent aussi leur journée, peuvent la lire. Elle est effacée automatiquement après le lendemain (3 jours au plus), dès que tu arrêtes le partage, ou quand tu supprimes ton compte.</p>
+  </section>
+
+  <section id="fiches-orientation">
+    <h2><span class="n">20</span> Fiches de révision, jeux et Parcoursup</h2>
+    <p>Tes fiches, ton record aux jeux et tes rappels Parcoursup restent sur ton téléphone. Quand tu envoies un paquet de fiches à un ami, c'est toi qui choisis l'application d'envoi ; rien ne passe par nos serveurs. Les questions posées à Flamy pour trouver un réglage sont traitées sur le téléphone et ne sont pas envoyées. Ta classe, choisie pour la course de Flamy, reste aussi sur ton téléphone.</p>
+    <p>« Mon avenir » : quand tu cherches une formation, les mots tapés sont envoyés au site de données ouvertes du ministère de l'Enseignement supérieur (data.enseignementsup-recherche.gouv.fr), qui voit aussi l'adresse internet de ton téléphone. Tes notes, ton bac, ta moyenne et tes vœux restent sur ton téléphone : les chances affichées sont calculées sur l'appareil.</p>
+  </section>
+
   <section id="changements">
-    <h2><span class="n">16</span> Changements de cette page</h2>
+    <h2><span class="n">21</span> Changements de cette page</h2>
     <p>Cette page peut être mise à jour si l'app évolue (nouvelle fonctionnalité, nouveau type de donnée). La date en haut de page indique la dernière version. Les changements importants seront signalés dans l'app.</p>
   </section>
 
